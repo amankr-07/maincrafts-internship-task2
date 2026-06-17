@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# ML model artifacts
+# *.pkl
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
