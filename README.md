@@ -122,7 +122,7 @@ Based on typical performance on the California Housing dataset:
 ### AI_ML_Task2_Model_Comparison.ipynb
 Complete Jupyter notebook with the full ML pipeline. Each section includes markdown explanations and well-commented code. Run this file first to train models and generate artifacts.
 
-### report.md
+### Enhanced_House_Price_Predictor_Report.pdf
 Comprehensive 1-2 page report covering:
 - Project objective and approach
 - Dataset description and feature engineering rationale
@@ -133,8 +133,6 @@ Comprehensive 1-2 page report covering:
 - Overfitting analysis findings
 - Conclusions and improvement ideas
 
-### requirements.txt
-List of all Python dependencies for easy installation.
 
 ### model/ directory
 Contains serialized model artifacts:
@@ -168,25 +166,6 @@ The report details several opportunities for improvement:
 4. **Advanced Feature Engineering**: Add polynomial features and interaction terms
 5. **Target Transformation**: Apply log transformation to address skewness
 6. **Outlier Handling**: Remove or robustly handle extreme values
-
-## Troubleshooting
-
-**Issue**: Import errors for scikit-learn or other libraries
-
-**Solution**: Ensure you've installed all dependencies with `pip install -r requirements.txt`
-
-**Issue**: Jupyter notebook won't open
-
-**Solution**: Ensure Jupyter is installed (`pip install jupyter`) and run from the project directory
-
-**Issue**: Model files not found after running notebook
-
-**Solution**: Ensure you ran all cells in the notebook, especially the model saving section
-
-## License
-
-This project uses the California Housing dataset from scikit-learn, which is available under a BSD license.
-
 ## Author
 
 Built as a comprehensive ML model comparison project demonstrating feature engineering, multiple model training, performance evaluation, and best practices for ML pipeline development.
